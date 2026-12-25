@@ -481,7 +481,7 @@ function llmstxt_format_price($price, $currency)
 
 /**
  * The language the file is written in: the configured code, else the store
- * default, else languages_id 1.
+ * default, else languages_id 43.
  *
  * @param object $db
  * @param array  $settings
