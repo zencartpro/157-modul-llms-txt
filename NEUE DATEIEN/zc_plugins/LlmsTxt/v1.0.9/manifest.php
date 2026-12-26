@@ -8,7 +8,7 @@
  * @copyright   2026
  * @license     GNU General Public License (GPL) - https://www.gnu.org/licenses/gpl-3.0.html
  * @version     1.0.9
- * @updated     2026-11-21 - webchills for Zen Cart German 
+ * @updated     2026-12-26 - webchills for Zen Cart German 
  */
 
 $llmstxtReadmeUrl = 'index.php?cmd=llms_txt_readme';
@@ -17,7 +17,7 @@ $llmstxtShowReadme = false;
 if (function_exists('zen_is_superuser') && defined('SUPERUSER_PROFILE')) {
     $llmstxtShowReadme = zen_is_superuser();
 }
-$llmstxtGithubUrl = 'https://github.com/zencartpro/llms-txt';
+$llmstxtGithubUrl = 'https://github.com/zencartpro/157-modul-llms-txt';
 
 $llmstxtForumUrl = '';
 
