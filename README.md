@@ -68,7 +68,7 @@ Optional wird auch die Datei `llms-full.txt` erstellt, die dieselben Abschnitte 
 
 ## Installation
 
-1. Laden Sie das Verzeichnis `zc_plugins/LlmsTxt/` so hoch, dass es unter `<Stammverzeichnis Ihres Shops>/zc_plugins/LlmsTxt/v1.0.4/` abgelegt wird. Nichts wird an einem anderen Ort abgelegt: keine Dateien in `admin/`, `includes/` oder Ihrem Template.
+1. Laden Sie das Verzeichnis `zc_plugins/LlmsTxt/` so hoch, dass es unter `<Stammverzeichnis Ihres Shops>/zc_plugins/LlmsTxt/v1.0.9/` abgelegt wird. Nichts wird an einem anderen Ort abgelegt: keine Dateien in `admin/`, `includes/` oder Ihrem Template.
 2. Gehen Sie in Ihrem Admin-Bereich zu **Module → Plugin-Manager**, wählen Sie **Automatic LLMs.txt Generator** aus und klicken Sie auf **Installieren**.
 
 Das Installationsprogramm erstellt eine Konfigurationsgruppe unter **Konfiguration → Automatischer LLMs.txt Generator**, fügt **Automatischer LLMs.txt Generator** zum Menü **Tools** hinzu und legt sofort eine erste `llms.txt` im Stammverzeichnis des Shops an, sofern dies möglich ist. Sollte das Stammverzeichnis nicht beschreibbar sein, wird dies angezeigt, und auf der Seite „Tools“ wird die Alternative erläutert.
@@ -125,7 +125,7 @@ Zen Cart verfügt über keinen eigenen Scheduler, weshalb dies über den Shop-Be
 
 ## Einstellungen
 
-Alle Einstellungen befinden sich unter **Konfiguration → Automatischer LLMs.txt-Generator** und sind dort erklärt
+Alle Einstellungen befinden sich unter **Konfiguration → Automatischer LLMs.txt-Generator** und sind dort erklärt.
 
 ## Die Seite „Tools“
 
